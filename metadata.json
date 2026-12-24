@@ -1,0 +1,6 @@
+{
+  "name": "FlowForge AI",
+  "description": "Personal AI Agent & Workflow Automation Platform. Build Agents. Connect Anything. Automate Everything.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

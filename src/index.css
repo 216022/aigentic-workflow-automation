@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision React Flow overrides for clean light/dark theme harmony */
+.react-flow__controls {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08) !important;
+  border: 1px solid rgb(226 232 240) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.dark .react-flow__controls {
+  border-color: rgb(30 41 59) !important;
+}
+
+.react-flow__controls-button {
+  background: #ffffff !important;
+  color: #334155 !important;
+  border-bottom: 1px solid rgb(226 232 240) !important;
+}
+
+.dark .react-flow__controls-button {
+  background: #0f172a !important;
+  color: #cbd5e1 !important;
+  border-bottom-color: rgb(30 41 59) !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #f1f5f9 !important;
+}
+
+.dark .react-flow__controls-button:hover {
+  background: #1e293b !important;
+}
+
+.react-flow__minimap {
+  border: 1px solid rgb(226 232 240) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+  background: #f8fafc !important;
+}
+
+.dark .react-flow__minimap {
+  border-color: rgb(30 41 59) !important;
+  background: #0b1120 !important;
+}
+
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  border: 2px solid #ffffff !important;
+  transition: transform 150ms ease;
+}
+
+.dark .react-flow__handle {
+  border-color: #0f172a !important;
+}
+
+.react-flow__handle:hover {
+  transform: scale(1.25);
+}
+
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+/* Smooth compact scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
